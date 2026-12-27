@@ -1,2 +1,3 @@
 # Life-Science
- Curiosities We Encounter All Around Us
+
+우리 주변에서 만나는 생명현상에 대한 호기심 풀어보기
